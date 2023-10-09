@@ -35,7 +35,44 @@
 # 2.5 Establishing Means-Morphological Chart
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|-----|------|-------|-------|
-|Sensing Board Cleaner|
+|Sensing Board Cleaner|![Infrared sensor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/a71ad4de-ac67-4dab-8780-12a108453225)|![](![ultrasonic sensor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/ef4cd98d-a15d-4e20-b303-43d5e24ad9c0))|![](![Color sensor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/b2cc5f59-8061-427b-88db-e86f1b34c17c))|
+|Duster Support|![](![c channel aluminium](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/752308cc-a1a7-45e7-abae-56b1a13542f5))|![G channel aluminium jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/c57f2f45-eb22-412e-82d3-e7fac5446722)|![L channel aluminium jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/2e6f7093-5071-43e6-a4bc-373107801734)|
+|Path for motion of board cleaner|![bicycle chain jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/42cf6cd2-ada7-42f1-9054-1b1ecb35b3a1)|![Load chain jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/a02144df-d180-4ed3-8262-3ea14e9d04ec)|
+|Clean the board|![Wooden duster jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/055ff4f3-f4b2-489b-bbbc-9e38e64875d7)|![home made duster](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/dfcb32cc-395e-4e7d-80c6-10efc1c1b234)|![cotton cloth duster jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/2051c253-77f3-4926-aa92-e6cdb53a4d33)|
+|Movement of Board Cleaner|![DC motor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/44b659d0-cdbf-4d8b-8d94-aba3080cfdc5)|![stepper motor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/3d427539-ce40-4ef1-a75d-589155cbab85)|![shunt motor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/3bad6cce-aa1f-4c45-855e-9de28019b248)|![servo motor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/f42255c8-497f-47af-8e64-b32738847cda)|
+|Micro controller of board cleaner|![A000005 Arduino nano board jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/8d1708d1-c766-43fe-ae60-664c41deec22)|![Arduino Uno R3 Board jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/7a88fbf7-0c9a-4802-810f-a4c93ad0e22e)|![CNC shield jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/37d72f3f-ba03-4010-83d3-34f70ecb90ea)|
+|Micro stepping motor driver|![A4988 Driver jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/02f2c0bd-fbc2-466a-8fb9-151b14e3df6f)|![robodo L298 driver jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/7753411c-949c-429c-a72a-6cedbc569527)|![DRV8825 Stepper Motor Drive jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/78640766-f0d6-447d-9065-24ca30c85f8f)|
+|Operating board cleaner|![Infrared sensor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/77742809-b1f4-44c6-8fb2-5319f630271b)|![Button connected with wire jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/7fbc3164-230a-4aa1-9526-4e45cfcfa559)|
+|Process completion indication|![Buzzer jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/810786fc-5278-4652-9b20-4b24afd7c3bf)|![LED Indicator jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/a92e239f-8545-47be-80f9-fe3d2c7519fd)|
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+|
+
 -
 -
 -
