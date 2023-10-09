@@ -33,7 +33,9 @@
 3.
 4.
 # 2.5 Establishing Means-Morphological Chart
--
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|-----|------|-------|-------|
+|Sensing Board Cleaner|
 -
 -
 -
