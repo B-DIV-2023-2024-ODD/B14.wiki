@@ -28,10 +28,13 @@
 --
 -
 # 2.4 Sub sytems Identified
-1.
-2.
-3.
-4.
+1. Cleaner fixing unit
+2. Indication unit
+3. Processing unit
+4. Termination unit
+5. Placing in initial position unit
+
+
 # 2.5 Establishing Means-Morphological Chart
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|-----|------|-------|-------|
@@ -45,44 +48,6 @@
 |Operating board cleaner|Infrared wireless remote ![Infrared sensor jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/77742809-b1f4-44c6-8fb2-5319f630271b)|Button connected with wire![Button connected with wire jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/7fbc3164-230a-4aa1-9526-4e45cfcfa559)|
 |Process completion indication|Buzzer ![Buzzer jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/810786fc-5278-4652-9b20-4b24afd7c3bf)|LED indicator![LED Indicator jpeg](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/a92e239f-8545-47be-80f9-fe3d2c7519fd)|
 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-|
-
--
--
--
--
--
--
--
--
-
--
 # 2.6 Concept Generation
 # 2.6.1 Concpet 1
 -
