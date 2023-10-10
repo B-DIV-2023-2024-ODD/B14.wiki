@@ -12,13 +12,9 @@
 |09|process start|
 |10|process completion|
 # 2.2 Function tree
--
--
--
--
--
--
--
+![Screenshot 2023-10-10 080112](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/7d0cdce0-586a-4188-9b03-46f785f1c088)
+
+
 # 2.3 Function clustering
 -
 
