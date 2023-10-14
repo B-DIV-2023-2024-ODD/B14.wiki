@@ -46,13 +46,9 @@
 
 # 2.6 Concept Generation
 # 2.6.1 Concpet 1
--
--
--
--
--
--
--
+![WhatsApp Image 2023-10-14 at 15 14 58_d76045a6](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/6adb6404-d0a0-4c1e-9b83-2a4aa555b363)
+
+
 # 2.6.2 Concept 2
 -
 -
