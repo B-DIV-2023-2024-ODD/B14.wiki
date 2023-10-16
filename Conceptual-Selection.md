@@ -24,3 +24,6 @@
 |8|remote control|9| | | |
 |9|energy efficiency|8| | | |
 |10|cost|6| | | |
+||score(+)|||||
+||score(-)|||||
+||Total|||||||
