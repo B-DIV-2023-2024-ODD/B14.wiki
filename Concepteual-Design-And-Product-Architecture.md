@@ -46,37 +46,25 @@
 
 # 2.6 Concept Generation
 # 2.6.1 Concpet 1
-![WhatsApp Image 2023-10-14 at 15 14 58_d76045a6](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/6adb6404-d0a0-4c1e-9b83-2a4aa555b363)
+
+![WhatsApp Image 2023-10-14 at 21 07 57_bc1282cf](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/531f9204-48f3-4bf9-8e3c-7740cc22d05f)
 
 
 # 2.6.2 Concept 2
--
--
--
--
--
--
--
 
--
+![WhatsApp Image 2023-10-14 at 15 14 58_d76045a6](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/6adb6404-d0a0-4c1e-9b83-2a4aa555b363)
+
+
 # 2.6.3 Concept 3
--
 
---
+![WhatsApp Image 2023-10-14 at 21 30 32_752384e7](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/f5b1473f-5538-4056-9616-92cdef8d0a86)
 
--
--
--
--
--
+
+
 # 2.6.4 Concept 4
--
--
--
--
 
--
--
+
+
 
 
 -
