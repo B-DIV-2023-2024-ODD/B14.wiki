@@ -1,4 +1,13 @@
-# Task1: Weights to the Objectives
+# Task-1: Weights to the Objectives
 |Sl.No|Objectives|Weights|
 |-------|------|---------|
-|1|     |      |
+|1|Privacy control     |9      |
+|2|ease to use|8|
+|3|maintance|7|
+|4|automatic operate|7|
+|5|portable|6|
+|6|safety|8|
+|7|adaptibility|8|
+|8|remote control|9|
+|9|energy efficiency|8|
+|10|cost|6|
