@@ -2,6 +2,5 @@
 |Sl.No|Name|roll no.|sr no.|
 |--------|---------|---------|-------|
 |01|AMAN H PATHAN|209|02fe23bch018|
-
 |02|VINAYAK HOOLI|225|02fe23bch027|
 |03|VINAYAK P PARSEKAR|242|02fe23bcv020|
