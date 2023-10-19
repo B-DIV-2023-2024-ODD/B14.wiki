@@ -21,11 +21,10 @@
 
 
 # 2.4 Sub sytems Identified
-1. Cleaner fixing unit
-2. Indication unit
-3. Processing unit
+1. Sense unit
+2. Processing unit
+3. Indication unit
 4. Termination unit
-5. Placing in initial position unit
 
 
 # 2.5 Establishing Means-Morphological Chart
