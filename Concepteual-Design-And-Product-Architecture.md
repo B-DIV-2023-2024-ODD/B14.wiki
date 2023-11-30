@@ -12,19 +12,21 @@
 |09|process start|
 |10|process completion|
 # 2.2 Function tree
-![Screenshot 2023-10-16 215125](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/634c17bf-8919-4efc-a61a-4d7ae5934177)
+
+![Screenshot 2023-11-30 121253](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/ae5da610-e809-4856-8e50-13cfa272efb0)
 
 
 # 2.3 Function clustering
-![Screenshot 2023-10-16 215059](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/2bbb9daf-484a-42c0-91a4-6c8ff848fc5d)
+![Screenshot 2023-11-30 122502](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/2bccff4f-8cdc-48d4-9cdf-6275296f3e53)
+
 
 
 
 # 2.4 Sub sytems Identified
-1. Sense unit
-2. Processing unit
+1. Information unit
+2. moving unit
 3. Indication unit
-4. Termination unit
+4. Terminating unit
 
 
 # 2.5 Establishing Means-Morphological Chart
