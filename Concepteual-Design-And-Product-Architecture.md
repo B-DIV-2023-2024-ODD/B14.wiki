@@ -62,6 +62,7 @@
 # 2.6.4 Concept 4
 
 
+![WhatsApp Image 2023-12-05 at 09 01 52_89bbc75c](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/2727059f-a813-4c83-b226-ac8631ac4f06)
 
 
 
