@@ -1,2 +1,6 @@
-....
-![Screenshot 2023-12-07 130645](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/dcef469d-1351-4f46-bc49-136da95e5c9e)
+|Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight|Quantity|Total|mJ/m^3|MJ/kg|Total embodied energy MJ|
+|------|----------|----|----|-----|-----|---|----|---|-----|------|
+||||||||||||
+||||||||||||
+||||||||||||
+||||||||||||
