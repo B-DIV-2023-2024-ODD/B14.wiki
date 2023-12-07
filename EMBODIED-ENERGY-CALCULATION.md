@@ -1,6 +1,6 @@
-|Consumables|Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight|Quantity|Total|mJ/m^3|MJ/kg|Total embodied energy MJ|
-|------|----------|----|----|-----|-----|---|----|---|-----|------|
-||||||||||||
-||||||||||||
-||||||||||||
-||||||||||||
+|sl.no|Consumables|Length(cm)|Width(cm)|Thickness(cm)|Volume(cm^3)|Weight(g)|Quantity|Total volume|total weight|MJ/k(g)| MJ |
+|--|------|----------|----|----|-----|-----|---|----|---|-----|------|
+|01|foam sheet|35|20|1|700|10.5|1|700|10.5|||
+|02|duster|10|4|2.5|100|70|1|100|70|||
+|03|plastic support|10|15|3|300|291|1|300|291|||
+|04|nut & bolts|||||||||||
