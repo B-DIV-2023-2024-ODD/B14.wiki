@@ -10,8 +10,7 @@
 # back view
 ![Screenshot 2023-12-07 140837](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/90732749-1a06-4733-928d-20a9e82d3997)
 # upper view
-
-![WhatsApp Image 2023-12-07 at 14 54 50_970733e2](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/52b2aab7-ef7f-41de-b3d9-bc34d3282ff9)
+![image](https://github.com/B-DIV-2023-2024-ODD/B14/assets/146053831/048d30a2-2c33-4d5a-8359-deb09b8e1bbd)
 
 
 
