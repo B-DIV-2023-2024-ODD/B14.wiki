@@ -1,16 +1,16 @@
 # 2.1 Establishing Functions
 |Sl.No|Function|
 |--------|-------------|
-|01|sense the board|
-|02|Clean the Board|
-|03|sense the matter|
-|04|Exclusively clean the matter|
-|05|hold the board{fix}|
-|06|After cleaning the board machine should hold in it's initial position|
-|07|Machine will work on battery|
-|08|indication of low battery|
-|09|process start|
-|10|process completion|
+
+|01|Clean the Board|
+|02|sense the matter|
+|03|Exclusively clean the matter|
+|04|hold the board{fix}|
+|05|After cleaning the board machine should hold in it's initial position|
+|06|Machine will work on battery|
+|07|indication of low battery|
+|08|process start|
+|09|process completion|
 # 2.2 Function tree
 
 ![Screenshot 2023-11-30 121253](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/ae5da610-e809-4856-8e50-13cfa272efb0)
