@@ -3,9 +3,7 @@
 
 ## CIRCUIT DIAGRAM over view
 
-
-![Screenshot 2023-12-12 091930](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/74de8012-f50a-486d-802e-46f230eee329)
-
+![image](https://github.com/B-DIV-2023-2024-ODD/B14/assets/146053831/1fccd53c-5604-4543-8f5b-e37b636cb6e4)
 
 
 
