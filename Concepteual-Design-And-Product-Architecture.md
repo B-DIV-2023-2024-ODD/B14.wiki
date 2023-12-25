@@ -1,7 +1,6 @@
 # 2.1 Establishing Functions
 |Sl.No|Function|
 |--------|-------------|
-|------|------|
 |01|Clean the Board|
 |02|sense the matter|
 |03|Exclusively clean the matter|
