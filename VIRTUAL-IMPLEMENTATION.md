@@ -17,4 +17,4 @@
 
 # down view
 
-![WhatsApp Image 2023-12-07 at 14 55 08_21629e68](https://github.com/B-DIV-2023-2024-ODD/B14/assets/145681899/866b81dd-b399-4724-a993-027dc3605098)
+![image](https://github.com/B-DIV-2023-2024-ODD/B14/assets/146053831/7cc7ae55-da7f-4117-9623-c9c6e2f8f927)
