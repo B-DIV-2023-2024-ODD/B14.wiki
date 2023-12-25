@@ -6,7 +6,7 @@ Density of the acrylic sheet=1.15g/cm^3
 
 Density of the foam sheet=0.015g/cm^3
 
-Mass of the dc motor=250gm
+Mass of stepper motor=500 gm
 
 Mass of the Pully=0.50 gm
 
@@ -35,9 +35,7 @@ m=0.015*700
 m=10.5g
 
 # mass of 2 motor
-m= 2 * 200g
-m= 400g
-
+m= 400 gm
 
 
 
