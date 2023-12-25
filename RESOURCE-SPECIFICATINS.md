@@ -88,7 +88,7 @@ m=v*0.970
 
 m=291g
 
-Total mass T=mass of foam sheet + mass of 2 motor +  mass of duster +  mass of plastic supporter +mass of Aluminium rod
+Total mass T=mass of foam sheet + mass of stepper motor +  mass of duster +  mass of plastic supporter +mass of Aluminium rod
 
 T=(10.5+400+70+155.43+291) * 10^-3
 
