@@ -125,3 +125,22 @@ Power=V*I
 Power=5*40010^-3
 
 power=2W
+
+
+
+
+
+# Carbon footprint Calculation
+
+
+Total usage in day = 2hrsx2W
+                   = 0.004KW
+
+Yearly usage = 0.004KW x 365 days 
+             = 1.46 KW
+
+Yearly money spent = 1.460 x 6rs
+                   = 8.76 rs
+
+Yearly Carbon foot print = 1.46 x 0.85kg
+                         = 1.24kgCO2
