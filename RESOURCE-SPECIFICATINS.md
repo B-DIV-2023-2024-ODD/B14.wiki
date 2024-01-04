@@ -1,6 +1,6 @@
 Diameter of the Pully=1.5cm
 
-Radius of the Aluminium=0.5cm
+Radius of the Aluminium  =0.5cm
 
 Density of the acrylic sheet=1.15g/cm^3
 
@@ -10,7 +10,7 @@ Mass of stepper motor=400 gm
 
 Mass of the Pully=0.50 gm
 
-#  Calculation of foam sheet 
+#  Calculation of acrylic sheet 
 
   b=1cm
 
