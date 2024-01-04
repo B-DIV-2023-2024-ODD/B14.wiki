@@ -34,7 +34,7 @@ m=0.015*700
 
 m=10.5g
 
-# mass of 2 motor
+# mass of stepper motor
 m= 400 gm
 
 
