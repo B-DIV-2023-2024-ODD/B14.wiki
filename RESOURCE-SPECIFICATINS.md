@@ -4,8 +4,6 @@ Radius of the Aluminium  =0.5cm
 
 Density of the acrylic sheet=1.15g/cm^3
 
-Density of the foam sheet=0.015g/cm^3
-
 Mass of stepper motor=400 gm
 
 Mass of the Pully=0.50 gm
